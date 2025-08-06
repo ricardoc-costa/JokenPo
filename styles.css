@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+body {
+    background: url("https://picsum.dev/1600/900");
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 20px;
+    background-color: #ffffffaa;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.buttons{
+ margin: 30px 0;
+    display: flex;
+    gap: 40px;
+}
+
+button{
+    padding: 10px;
+    font-size: 50px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: opacity 0.5s ease-in-out;
+}
+.reset{
+    padding: 0;
+    font-size: 25px;
+    background-color: transparent;
+
+}
+
+button:hover{
+    opacity: 0.7;
+}
+
+#rock{
+    background-color: #8e44ad ;
+}
+
+#paper{
+    background-color: #27ae60 ;
+}
+
+#scissors{
+    background-color: #2980b9 ;
+}
+
+p{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+h1{
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.yourScore{
+    color: blue;
+}
+
+.machineScore{
+    color: red;
+}
